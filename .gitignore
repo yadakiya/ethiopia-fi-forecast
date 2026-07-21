@@ -1,0 +1,43 @@
+# Environment variables (API keys, secrets)
+.env
+.env.local
+*.env
+
+# Dependencies / Packages
+node_modules/
+vendor/
+venv/
+.venv/
+
+# Build outputs & cache
+dist/
+build/
+.next/
+*.log
+
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.ldf
+*.mdf
+
+# Local data & export files
+/data/
+/datasets/
+*.csv
+*.json
+*.xlsx
+*.parquet
+
+# Uploaded media (user profile photos, uploaded docs, etc.)
+/uploads/
+/media/
+/storage/
